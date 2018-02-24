@@ -1,1 +1,7 @@
-Welcome to the Easy3wPlatDoc wiki!
+1. easy3w平台wiki文档主要包含内容：
+* 平台使用文档。
+* 业务支持文档。
+* 技术支持文档。
+* 市场支持文档。
+
+
